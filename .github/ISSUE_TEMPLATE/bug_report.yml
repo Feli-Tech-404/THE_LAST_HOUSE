@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a problem in THE_LAST_HOUSE
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve THE_LAST_HOUSE!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Explain what happened.
+      placeholder: Describe the problem...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how the problem happened.
+      placeholder: |
+        1. Open the game
+        2. Enter a room
+        3. Describe what happened
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: false
+
+  - type: input
+    id: system
+    attributes:
+      label: Operating System
+      placeholder: Windows 11
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Add screenshots if available.
+    validations:
+      required: false
