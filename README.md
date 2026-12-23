@@ -64,6 +64,20 @@ More information, screenshots, and gameplay footage will be added soon.
 
 ---
 
+📸 Screenshots
+
+Screenshots of THE LAST HOUSE will be published here soon.
+
+🎬 Gameplay Trailer
+
+Official gameplay trailer coming soon.
+
+🎥 Gameplay Preview
+
+A first look at the atmosphere, environments, and gameplay of THE LAST HOUSE will be available soon.
+
+---
+
 Welcome to THE LAST HOUSE.
 
 ---
@@ -131,6 +145,20 @@ THE LAST HOUSE یک پروژه مستقل در سبک ترسناک است که �
 در حال آماده‌سازی برای انتشار عمومی.
 
 اطلاعات بیشتر، تصاویر محیط بازی و ویدئوهای گیم‌پلی در آینده به این مخزن اضافه خواهند شد.
+
+---
+
+📸 تصاویر بازی
+
+تصاویر محیط بازی THE LAST HOUSE به‌زودی در این بخش منتشر خواهند شد.
+
+🎬 تریلر بازی
+
+تریلر رسمی گیم‌پلی به‌زودی منتشر خواهد شد.
+
+🎥 پیش‌نمایش بازی
+
+نمایی از فضای بازی، محیط‌ها و گیم‌پلی THE LAST HOUSE در آینده منتشر می‌شود.
 
 ---
 
